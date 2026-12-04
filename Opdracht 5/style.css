@@ -1,0 +1,26 @@
+body {
+  background-color: #02132e;
+  min-height: 200vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.bubble-container {
+  width: 50%;
+  min-height: 150vh;
+  margin: 20px auto;
+  padding: 20px;
+}
+.bubble {
+  background-color: #e8ecf2;
+  color: #111;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.shift-right {
+  left: 250px;
+}
